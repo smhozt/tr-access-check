@@ -14,7 +14,7 @@ Kullanım:
   python domain_check.py
   python domain_check.py --out sonuc.json
   GLOBALPING_TOKEN=xxxx python domain_check.py     (önerilir, ücretsiz hesap token'ı)
-  DOMAIN_LIST="Betsat:betsat1862.com" python domain_check.py   (listeyi dışarıdan ver)
+  DOMAIN_LIST="Betsat:betsat1859.com" python domain_check.py   (listeyi dışarıdan ver)
   python domain_check.py --notify                  (durum değişince Telegram'a yazar; PANEL_URL + NOTIFY_SECRET varsa panelden Chrome bildirimi de gider)
 
 Bildirim modu (--notify): TELEGRAM_TOKEN ve TELEGRAM_CHAT_IDS (virgülle ayrılmış)
@@ -62,14 +62,14 @@ from datetime import datetime, timedelta, timezone
 
 # (marka, domain) - yeni domain gelince burayı güncelle
 DOMAINS = [
-    ("Superbetin", "superbetin2920.com"),
-    ("Betsat",     "betsat1862.com"),
+    ("Superbetin", "superbetin2918.com"),
+    ("Betsat",     "betsat1859.com"),
     ("Turkbet",    "790turkbet.com"),
 ]
 
 # İstersen listeyi dosyaya yazmak yerine DOMAIN_LIST ortam değişkeniyle ver
 # (GitHub: Settings > Secrets and variables > Actions > Variables > DOMAIN_LIST).
-# Format: "Superbetin:superbetin2920.com,Betsat:betsat1862.com,Turkbet:790turkbet.com"
+# Format: "Superbetin:superbetin2918.com,Betsat:betsat1859.com,Turkbet:790turkbet.com"
 # Doluysa yukarıdaki DOMAINS listesi yerine bu kullanılır. Domain rotasyonunda
 # sadece değişkeni güncellemen yeter, commit gerekmez.
 
@@ -235,9 +235,18 @@ def bad_ip(ip):
     return a.is_loopback or a.is_unspecified or a.is_private or a.is_link_local
 
 
+def probe_offline(r):
+    """Globalping probe'u o an çevrimdışıysa (ölçüm hiç yapılmadı) True."""
+    low = str(r.get("rawOutput") or r.get("status") or "").lower()
+    return "currently offline" in low or "probe is offline" in low or "try again later" in low
+
+
 def analyze_dns(item):
     r = item.get("result", {})
     if r.get("status") != "finished":
+        if probe_offline(r):
+            return {"state": "PROBE_OFFLINE", "detail": "probe çevrimdışı",
+                    "resolver": None, "ips": [], "public_dns": False}
         return {"state": "HATA", "detail": (r.get("rawOutput") or r.get("status") or "")[:100],
                 "resolver": None, "ips": [], "public_dns": False}
     resolver = str(r.get("resolver", ""))
@@ -261,7 +270,9 @@ def analyze_http(item):
     if r.get("status") != "finished":
         raw = (r.get("rawOutput") or r.get("status") or "")
         low = raw.lower()
-        if "querya" in low or "enotfound" in low or "eai_again" in low or "getaddrinfo" in low:
+        if probe_offline(r):
+            state = "PROBE_OFFLINE"     # probe çevrimdışı: ölçüm yapılamadı, ISP hatası değil
+        elif "querya" in low or "enotfound" in low or "eai_again" in low or "getaddrinfo" in low:
             state = "DNS_HATA"          # probe domaini çözemedi (DNS tarafı)
         elif ("econnreset" in low or "reset by peer" in low or "socket hang up" in low
               or "disconnected" in low):
@@ -293,6 +304,8 @@ def analyze_http(item):
 def probe_verdict(dns, http):
     if dns["state"] == "ENGEL" or http["state"] == "SAYFA_ENGEL":
         return "ENGELLI"
+    if http["state"] == "PROBE_OFFLINE":
+        return "OLCULEMEDI"
     if http["state"] == "KORUMA":
         return "KORUMA"
     if http["state"] == "OK":
@@ -777,6 +790,7 @@ HTTP_LABEL = {
     "ERISIM_HATA": "çıkış ağından ulaşılamıyor (DNS/IP engeli olabilir)",
     "KORUMA_RED": "ölçülemedi (site mobil IP'yi reddetti)",
     "KORUMA": "koruma/bot kontrolü (engel değil)",
+    "PROBE_OFFLINE": "probe çevrimdışı (ölçülemedi)",
     "HATA": "hata",
 }
 
