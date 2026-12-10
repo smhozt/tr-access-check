@@ -50,7 +50,25 @@ jobs:
           path: domain_state.json
           key: domain-state-${{ github.run_id }}
 
+      # Sonucu panele dogrudan yollar (GitHub onbellegini beklemeden anlik gorunur).
+      # PANEL_URL / NOTIFY_SECRET yoksa ya da panel cevap vermezse sessizce gecer.
+      - name: Panele gonder
+        continue-on-error: true
+        if: always()
+        env:
+          PANEL_URL: ${{ secrets.PANEL_URL }}
+          NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
+        run: |
+          if [ -f domain_status.json ] && [ -n "$PANEL_URL" ] && [ -n "$NOTIFY_SECRET" ]; then
+            curl -sS -m 20 -X POST "${PANEL_URL%/}/api/ingest?kind=main" \
+              -H "Authorization: Bearer $NOTIFY_SECRET" \
+              -H "Content-Type: application/json" \
+              --data-binary @domain_status.json \
+              -w "\npanel: HTTP %{http_code}\n"
+          fi
+
       # Panel icin son sonucu "durum-ana" dalina tek commit olarak yazar (main'e dokunmaz).
+      # Yedek yoldur: panel dogrudan gonderimi alamazsa buradan okur.
       - name: Paneli guncelle
         continue-on-error: true
         if: always()
