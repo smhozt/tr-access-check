@@ -2,7 +2,7 @@ name: TR Erisim Kontrolu
 
 on:
   schedule:
-    - cron: '4,19,34,49 4-20 * * *'   # 15 dk'da bir; UTC 21:00-03:59 (TR 00:00-06:59) arasi calismaz
+    - cron: '2,12,22,32,42,52 4-20 * * *'   # 10 dk'da bir; UTC 21:00-03:59 (TR 00:00-06:59) arasi calismaz
   workflow_dispatch:          # elle de calistirilabilir
 
 permissions:
