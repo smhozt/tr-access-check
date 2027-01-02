@@ -1,0 +1,455 @@
+{
+  "checked_at": "2027-01-02T13:40:00+00:00",
+  "results": [
+    {
+      "brand": "Superbetin",
+      "domain": "superbetin2952.com",
+      "overall": "ACIK",
+      "probes": [
+        {
+          "asn": 9121,
+          "network": "Turk Telekomunikasyon Anonim Sirketi",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 9121,
+          "network": "Turk Telekomunikasyon Anonim Sirketi",
+          "city": "Sancaktepe",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 47331,
+          "network": "TTNet",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Ankara",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Trabzon",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "8.8.8.8",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": true
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 12735,
+          "network": "TurkNet Iletisim Hizmetleri",
+          "city": "Antalya",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        }
+      ],
+      "mobile": [],
+      "dns_id": "2snnWdbAwyiqEWXUj00221naV",
+      "http_id": "2tZbOR6juGqR7JhqU00221naV"
+    },
+    {
+      "brand": "Betsat",
+      "domain": "betsat2029.com",
+      "overall": "ACIK",
+      "probes": [
+        {
+          "asn": 9121,
+          "network": "Turk Telekomunikasyon Anonim Sirketi",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 9121,
+          "network": "Turk Telekomunikasyon Anonim Sirketi",
+          "city": "Sancaktepe",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 47331,
+          "network": "TTNet",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Ankara",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Trabzon",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "8.8.8.8",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": true
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 12735,
+          "network": "TurkNet Iletisim Hizmetleri",
+          "city": "Antalya",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        }
+      ],
+      "mobile": [],
+      "dns_id": "2jz7f4JLgrUNQ2e4O00221naV",
+      "http_id": "2FtH2c3lGKsM1WsWv00221naV"
+    },
+    {
+      "brand": "Turkbet",
+      "domain": "829turkbet.com",
+      "overall": "ACIK",
+      "probes": [
+        {
+          "asn": 9121,
+          "network": "Turk Telekomunikasyon Anonim Sirketi",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 9121,
+          "network": "Turk Telekomunikasyon Anonim Sirketi",
+          "city": "Sancaktepe",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 47331,
+          "network": "TTNet",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Istanbul",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Ankara",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 34984,
+          "network": "Superonline Iletisim Hizmetleri",
+          "city": "Trabzon",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "8.8.8.8",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": true
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        },
+        {
+          "asn": 12735,
+          "network": "TurkNet Iletisim Hizmetleri",
+          "city": "Antalya",
+          "dns": {
+            "state": "OK",
+            "detail": "82.41.176.100",
+            "resolver": "private",
+            "ips": [
+              "82.41.176.100"
+            ],
+            "public_dns": false
+          },
+          "http": {
+            "state": "OK",
+            "code": 200,
+            "detail": "HTTP 200"
+          },
+          "verdict": "ACIK"
+        }
+      ],
+      "mobile": [],
+      "dns_id": "2rrVRlc3ZFF8aaN7t00221naV",
+      "http_id": "2IIjSfzMlEC7eVGv400221naV"
+    }
+  ]
+}
